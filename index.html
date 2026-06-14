@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Spotify Log in Page</title>
+        <style>body{
+    background-color:black ;
+
+}
+    h1{
+        font-family: Arial Black;
+        color: white;
+        text-align: center;
+    }
+    h6{
+        font-family: Arial;
+        color: white;
+        text-align: center;
+
+    }
+    p{
+        color: white;
+        text-align: center;
+        font-family: Arial;
+    }
+    h5{
+        color: Gray;
+        text-align: center;
+        font-family: Arial;
+    }
+    a{
+        color:white;
+        text-decoration: none;
+        padding:5px 5px 5px 5px;
+        text-align: center;
+    }
+    a:link{
+        background-color: black;
+        display: block;
+        font-family: Arial;
+    }
+    button {
+        display: block;
+        margin: 0 auto;
+        width: 300px;
+        height: 45px;
+        color: white;
+        background-color: black;
+        border-radius: 50px;
+        border-color: white;
+        margin-bottom: 1%;
+            }
+h4{
+    color: white;
+    text-align: center;
+    font-family: arial;
+}
+input{
+    margin: 100px;
+    padding: 10px;
+    font-size: 20px;
+    width: 270px;
+    height: 20px;
+    background-color: black;
+    color: whitesmoke;
+    margin-bottom: 0%;
+    margin-top: 1%;
+    border-color: white;
+}
+#demo{
+    float: right;
+    width: 220px; 
+    height: 210px; 
+    border-radius: 25px; 
+    border: solid 2px teal; 
+    margin-right: 10%; 
+    margin-left: 3%;
+}
+</style>
+
+    </head>
+    <body>
+        
+    <p>
+        <img src="spotify.jpg" alt="spotiify"
+        style="float: center; width: 30px; height: 30px;">
+    </p>
+        <h1>Welcome back</h1>
+
+    <form onsubmit="redirectToAccount(event)">
+    <label for="codeInput" style="color: white; font-family: arial black; font-size: 10px; margin: 519px;">Email</label><br>
+    <center>
+     
+        <input type="text" id="codeInput" placeholder="Username or Email" required><br></center><br>
+     <label for="codeInput" style="color: white; font-family: arial black; font-size: 10px; margin: 519px;">Password</label><br>   
+        <center><input type="password" id="passwordInput" placeholder="Password" required>
+    </center> <br>
+    
+    <button type="submit" style="background-color: green; color: black; border-color: green;">Continue</button>
+</form>   
+
+<script>
+function redirectToAccount(event) {
+    event.preventDefault(); 
+    
+    const userInput = document.getElementById('codeInput').value.trim().toLowerCase();
+    const passInput = document.getElementById('passwordInput').value.trim();
+    
+
+    if (userInput === 'lurence' && passInput === '1234') {
+        window.location.href = 'Lurence.html';
+    } 
+    else if (userInput === 'charice' && passInput === '5678') {
+        window.location.href = 'Charice.html';
+    } 
+    else if (userInput === 'steffany' && passInput === '8765') {
+        window.location.href = 'steffany.html';
+    } 
+    else {
+        alert('Invalid access code or password. Please try again.');
+    }
+}
+</script>
+
+        <h6>or</h6>
+
+        <button><img src="google.jpg"style="float: left; width:20px; height:20px;"/>Continue with Google</button>
+        <button><img src="facebook.jpg" style="float: left; width:20px; height:20px;"/>Continue with Facebook</button>
+
+        <button><img src="apple.jpg" style="float: left; width:20px; height:20px;"/>Continue with Apple </button>
+
+        <h5>Don't have an account?</h5>
+        <a href="signuppage.html" >Sign up</a>
+
+
+</body>
+</html>

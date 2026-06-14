@@ -1,0 +1,17 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <g fill="none" stroke="white" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+
+    <!-- Bottom book -->
+    <path d="M18 82 H102 C108 82 112 86 112 92 V104 H28 C22 104 18 100 18 94 Z"></path>
+    <line x1="28" y1="82" x2="28" y2="104"></line>
+
+    <!-- Middle book -->
+    <path d="M12 56 H96 C102 56 106 60 106 66 V78 H22 C16 78 12 74 12 68 Z"></path>
+    <line x1="22" y1="56" x2="22" y2="78"></line>
+
+    <!-- Top book -->
+    <path d="M26 30 H110 C116 30 120 34 120 40 V52 H36 C30 52 26 48 26 42 Z"></path>
+    <line x1="36" y1="30" x2="36" y2="52"></line>
+
+  </g>
+</svg>
